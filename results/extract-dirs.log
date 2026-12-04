@@ -1,0 +1,42 @@
+remote: 911 tensors
+L 0 unchanged
+L 1 unchanged
+L 2 unchanged
+L 3 unchanged
+L 4 unchanged
+L 5 unchanged
+L 6 unchanged
+L 7 unchanged
+L 8 edit ssm_out=0.0539 ffn_down_shexp=0.0539 | sv 2.920 2.673 0.0313 | strengths 1.750 1.500 | unexplained 0.152 0.970
+L 9 edit ssm_out=0.0532 ffn_down_shexp=0.0576 | sv 2.912 2.655 0.0289 | strengths 1.750 1.500 | unexplained 0.152 0.875
+L10 edit ssm_out=0.0562 ffn_down_shexp=0.0560 | sv 3.050 2.699 0.0340 | strengths 1.750 1.500 | unexplained 0.149 0.972
+L11 edit attn_output=0.0543 ffn_down_shexp=0.0508 | sv 3.432 2.988 0.0476 | strengths 1.750 1.500 | unexplained 0.156 0.984
+L12 edit ssm_out=0.0608 ffn_down_shexp=0.0535 | sv 3.509 2.853 0.0300 | strengths 1.750 1.500 | unexplained 0.134 0.929
+L13 edit ssm_out=0.0541 ffn_down_shexp=0.0569 | sv 3.026 2.541 0.0350 | strengths 1.750 1.500 | unexplained 0.151 0.890
+L14 edit ssm_out=0.0527 ffn_down_shexp=0.0573 | sv 2.993 2.430 0.0329 | strengths 1.750 1.500 | unexplained 0.165 1.104
+L15 edit attn_output=0.0493 ffn_down_shexp=0.0588 | sv 3.286 2.828 0.0717 | strengths 1.750 1.499 | unexplained 0.182 0.999
+L16 edit ssm_out=0.0560 ffn_down_shexp=0.0563 | sv 3.151 2.813 0.0338 | strengths 1.750 1.500 | unexplained 0.147 0.953
+L17 edit ssm_out=0.0546 ffn_down_shexp=0.0543 | sv 3.078 2.703 0.0356 | strengths 1.750 1.500 | unexplained 0.152 0.930
+L18 edit ssm_out=0.0536 ffn_down_shexp=0.0532 | sv 2.944 2.638 0.0499 | strengths 1.750 1.501 | unexplained 0.165 0.955
+L19 edit attn_output=0.0510 ffn_down_shexp=0.0606 | sv 3.554 2.952 0.0608 | strengths 1.750 1.500 | unexplained 0.160 0.956
+L20 edit ssm_out=0.0595 ffn_down_shexp=0.0618 | sv 3.451 2.694 0.0379 | strengths 1.750 1.500 | unexplained 0.134 0.877
+L21 edit ssm_out=0.0532 ffn_down_shexp=0.0569 | sv 3.004 2.747 0.0365 | strengths 1.750 1.500 | unexplained 0.155 0.963
+L22 edit ssm_out=0.0546 ffn_down_shexp=0.0621 | sv 3.156 2.940 0.0413 | strengths 1.750 1.500 | unexplained 0.154 0.932
+L23 edit attn_output=0.0511 ffn_down_shexp=0.0602 | sv 3.796 3.007 0.0776 | strengths 1.750 1.500 | unexplained 0.169 0.903
+L24 edit ssm_out=0.0572 ffn_down_shexp=0.0605 | sv 3.162 2.717 0.0382 | strengths 1.750 1.500 | unexplained 0.141 1.001
+L25 edit ssm_out=0.0492 ffn_down_shexp=0.0555 | sv 3.181 2.569 0.0629 | strengths 1.750 1.500 | unexplained 0.191 0.984
+L26 edit ssm_out=0.0529 ffn_down_shexp=0.0617 | sv 3.188 2.718 0.0427 | strengths 1.750 1.500 | unexplained 0.160 1.088
+L27 edit attn_output=0.0510 ffn_down_shexp=0.0587 | sv 3.445 2.976 0.0480 | strengths 1.750 1.500 | unexplained 0.168 0.748
+L28 edit ssm_out=0.0528 ffn_down_shexp=0.0516 | sv 2.977 2.633 0.0407 | strengths 1.750 1.500 | unexplained 0.155 1.063
+L29 edit ssm_out=0.0489 ffn_down_shexp=0.0541 | sv 3.530 2.993 0.0469 | strengths 1.750 1.500 | unexplained 0.182 0.994
+L30 edit ssm_out=0.0528 ffn_down_shexp=0.0663 | sv 3.084 2.579 0.0441 | strengths 1.750 1.500 | unexplained 0.157 0.912
+L31 edit attn_output=0.0482 ffn_down_shexp=0.0568 | sv 3.559 2.919 0.0676 | strengths 1.750 1.500 | unexplained 0.179 0.994
+L32 edit ssm_out=0.0503 ffn_down_shexp=0.0489 | sv 2.849 2.389 0.0387 | strengths 1.750 1.500 | unexplained 0.165 1.439
+L33 edit ssm_out=0.0492 ffn_down_shexp=0.0495 | sv 4.029 3.371 0.0553 | strengths 1.750 1.500 | unexplained 0.186 0.896
+L34 unchanged
+L35 unchanged
+L36 unchanged
+L37 unchanged
+L38 unchanged
+L39 unchanged
+saved 26 layers to dirs-rerun.npz

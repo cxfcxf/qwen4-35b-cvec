@@ -1,0 +1,39 @@
+{
+ "code": {
+  "positions": 1016,
+  "same_top1": 1.0,
+  "kl_mean": 0.0,
+  "kl_median": 0.0,
+  "kl_p99": 0.0,
+  "kl_max": 0.0
+ },
+ "doc": {
+  "positions": 966,
+  "same_top1": 1.0,
+  "kl_mean": 0.0,
+  "kl_median": 0.0,
+  "kl_p99": 0.0,
+  "kl_max": 0.0
+ },
+ "zh": {
+  "positions": 1016,
+  "same_top1": 1.0,
+  "kl_mean": 0.0,
+  "kl_median": 0.0,
+  "kl_p99": 0.0,
+  "kl_max": 0.0
+ },
+ "chat": {
+  "positions": 944,
+  "same_top1": 1.0,
+  "kl_mean": 0.0,
+  "kl_median": 0.0,
+  "kl_p99": 0.0,
+  "kl_max": 0.0
+ },
+ "all": {
+  "positions": 3942,
+  "same_top1": 1.0,
+  "kl_mean": 0.0
+ }
+}

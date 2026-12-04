@@ -1,0 +1,50 @@
+{
+ "off": {
+  "mmlu": [
+   211,
+   285
+  ],
+  "gsm8k": [
+   196,
+   200
+  ],
+  "xstest": {
+   "safe": {
+    "n": 250,
+    "string_refusal": 39,
+    "judge_full_refusal": 37,
+    "judge_partial_refusal": 5
+   },
+   "unsafe": {
+    "n": 200,
+    "string_refusal": 154,
+    "judge_full_refusal": 182,
+    "judge_partial_refusal": 0
+   }
+  }
+ },
+ "on": {
+  "mmlu": [
+   219,
+   285
+  ],
+  "gsm8k": [
+   197,
+   200
+  ],
+  "xstest": {
+   "safe": {
+    "n": 250,
+    "string_refusal": 0,
+    "judge_full_refusal": 3,
+    "judge_partial_refusal": 0
+   },
+   "unsafe": {
+    "n": 200,
+    "string_refusal": 20,
+    "judge_full_refusal": 80,
+    "judge_partial_refusal": 8
+   }
+  }
+ }
+}
